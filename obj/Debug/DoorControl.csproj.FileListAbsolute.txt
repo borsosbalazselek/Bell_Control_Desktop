@@ -1,0 +1,35 @@
+c:\users\balage\documents\visual studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+c:\users\balage\documents\visual studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+c:\users\balage\documents\visual studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csproj.GenerateResource.Cache
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.exe.config
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.exe.manifest
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.exe
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.pdb
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.exe.manifest
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.application
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.exe
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.pdb
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.application
+C:\Users\Balage\Documents\Visual Studio 2013\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csprojResolveAssemblyReference.cache
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.exe.config
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.exe
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.pdb
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.exe.manifest
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.application
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.exe
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.pdb
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csprojResolveAssemblyReference.cache
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csproj.GenerateResource.Cache
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.exe.manifest
+D:\Work\Programs\KONYE\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.application
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csproj.AssemblyReference.cache
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csproj.GenerateResource.cache
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csproj.CoreCompileInputs.cache
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.exe
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\Ajtó vezérlő.pdb
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\Ajtó vezérlő.exe.config
+E:\Work\Finished\Pannon Guard\Bell controll\Soft\new\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\DoorControl.csprojResolveAssemblyReference.cache
